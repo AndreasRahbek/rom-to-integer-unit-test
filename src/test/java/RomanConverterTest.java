@@ -105,7 +105,6 @@ class RomanConverterTest {
         assertInvalidRomanNumeral(nullString);
     }
 
-
     @Test
     void testInputIsEmptyThrowsError() { 
         // Arrange 
@@ -113,7 +112,6 @@ class RomanConverterTest {
 
         assertInvalidRomanNumeral(emptyString);
     }
-
 
     @Test
     void testInputIsEmptySpaceThrowsError() { 
@@ -130,6 +128,18 @@ class RomanConverterTest {
         "X V"
     })
     void testInvalidCharacters(String roman) {
+        assertInvalidRomanNumeral(roman);
+    }
+
+    @ParameterizedTest
+    @CsvSource({
+        "IXX",
+        "IXIX",
+        "IVIV",
+        "VIV",
+        "XXXIVIVIVIV"
+    })
+    void testNonCanonicalNumerals(String roman) {
         assertInvalidRomanNumeral(roman);
     }
 

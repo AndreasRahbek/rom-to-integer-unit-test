@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="RomanConverterTest" time="0.298" tests="51" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="RomanConverterTest" time="0.356" tests="56" errors="0" skipped="0" failures="5">
   <properties>
     <property name="java.specification.version" value="17"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,7 +15,7 @@
     <property name="user.country" value="DK"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="sun.boot.library.path" value="C:\Users\andre\AppData\Local\Programs\Eclipse Adoptium\jdk-17.0.10.7-hotspot\bin"/>
-    <property name="sun.java.command" value="C:\Users\andre\AppData\Local\Temp\surefire14790871779860470636\surefirebooter-20260130165338261_3.jar C:\Users\andre\AppData\Local\Temp\surefire14790871779860470636 2026-01-30T16-53-38_080-jvmRun1 surefire-20260130165338261_1tmp surefire_0-20260130165338261_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\andre\AppData\Local\Temp\surefire15453133480549173813\surefirebooter-20260130170759191_3.jar C:\Users\andre\AppData\Local\Temp\surefire15453133480549173813 2026-01-30T17-07-59_005-jvmRun1 surefire-20260130170759191_1tmp surefire_0-20260130170759191_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="test" value="RomanConverterTest"/>
     <property name="surefire.test.class.path" value="C:\Users\andre\CodeProjects\PBA\Software-Quality\rom-to-integer-unit-test\target\test-classes;C:\Users\andre\CodeProjects\PBA\Software-Quality\rom-to-integer-unit-test\target\classes;C:\Users\andre\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.0\junit-jupiter-api-5.10.0.jar;C:\Users\andre\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\andre\.m2\repository\org\junit\platform\junit-platform-commons\1.10.0\junit-platform-commons-1.10.0.jar;C:\Users\andre\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\andre\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.0\junit-jupiter-params-5.10.0.jar;C:\Users\andre\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.0\junit-jupiter-engine-5.10.0.jar;C:\Users\andre\.m2\repository\org\junit\platform\junit-platform-engine\1.10.0\junit-platform-engine-1.10.0.jar;C:\Users\andre\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\andre\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
@@ -31,7 +31,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\andre\AppData\Local\Temp\surefire14790871779860470636\surefirebooter-20260130165338261_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\andre\AppData\Local\Temp\surefire15453133480549173813\surefirebooter-20260130170759191_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="17.0.10+7"/>
@@ -59,55 +59,265 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="61.0"/>
   </properties>
-  <testcase name="testLowerAndMixedCaseInputs(String, int)[1]" classname="RomanConverterTest" time="0.041"/>
+  <testcase name="testNonCanonicalNumerals(String)[1]" classname="RomanConverterTest" time="0.056">
+    <failure message="Expected com.rahbek.InvalidRomanNumeralException to be thrown, but nothing was thrown." type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: Expected com.rahbek.InvalidRomanNumeralException to be thrown, but nothing was thrown.
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:73)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3111)
+	at RomanConverterTest.assertInvalidRomanNumeral(RomanConverterTest.java:206)
+	at RomanConverterTest.testNonCanonicalNumerals(RomanConverterTest.java:143)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+]]></failure>
+  </testcase>
+  <testcase name="testNonCanonicalNumerals(String)[2]" classname="RomanConverterTest" time="0.002">
+    <failure message="Expected com.rahbek.InvalidRomanNumeralException to be thrown, but nothing was thrown." type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: Expected com.rahbek.InvalidRomanNumeralException to be thrown, but nothing was thrown.
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:73)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3111)
+	at RomanConverterTest.assertInvalidRomanNumeral(RomanConverterTest.java:206)
+	at RomanConverterTest.testNonCanonicalNumerals(RomanConverterTest.java:143)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+]]></failure>
+  </testcase>
+  <testcase name="testNonCanonicalNumerals(String)[3]" classname="RomanConverterTest" time="0.002">
+    <failure message="Expected com.rahbek.InvalidRomanNumeralException to be thrown, but nothing was thrown." type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: Expected com.rahbek.InvalidRomanNumeralException to be thrown, but nothing was thrown.
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:73)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3111)
+	at RomanConverterTest.assertInvalidRomanNumeral(RomanConverterTest.java:206)
+	at RomanConverterTest.testNonCanonicalNumerals(RomanConverterTest.java:143)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+]]></failure>
+  </testcase>
+  <testcase name="testNonCanonicalNumerals(String)[4]" classname="RomanConverterTest" time="0.002">
+    <failure message="Expected com.rahbek.InvalidRomanNumeralException to be thrown, but nothing was thrown." type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: Expected com.rahbek.InvalidRomanNumeralException to be thrown, but nothing was thrown.
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:73)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3111)
+	at RomanConverterTest.assertInvalidRomanNumeral(RomanConverterTest.java:206)
+	at RomanConverterTest.testNonCanonicalNumerals(RomanConverterTest.java:143)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+]]></failure>
+  </testcase>
+  <testcase name="testNonCanonicalNumerals(String)[5]" classname="RomanConverterTest" time="0.002">
+    <failure message="Expected com.rahbek.InvalidRomanNumeralException to be thrown, but nothing was thrown." type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: Expected com.rahbek.InvalidRomanNumeralException to be thrown, but nothing was thrown.
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:73)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3111)
+	at RomanConverterTest.assertInvalidRomanNumeral(RomanConverterTest.java:206)
+	at RomanConverterTest.testNonCanonicalNumerals(RomanConverterTest.java:143)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+]]></failure>
+  </testcase>
+  <testcase name="testLowerAndMixedCaseInputs(String, int)[1]" classname="RomanConverterTest" time="0.003"/>
   <testcase name="testLowerAndMixedCaseInputs(String, int)[2]" classname="RomanConverterTest" time="0.001"/>
   <testcase name="testSubtractiveNumerals(String, int)[1]" classname="RomanConverterTest" time="0.001"/>
-  <testcase name="testSubtractiveNumerals(String, int)[2]" classname="RomanConverterTest" time="0.001"/>
-  <testcase name="testSubtractiveNumerals(String, int)[3]" classname="RomanConverterTest" time="0.001"/>
-  <testcase name="testSubtractiveNumerals(String, int)[4]" classname="RomanConverterTest" time="0.003"/>
-  <testcase name="testSubtractiveNumerals(String, int)[5]" classname="RomanConverterTest" time="0.0"/>
-  <testcase name="testSubtractiveNumerals(String, int)[6]" classname="RomanConverterTest" time="0.001"/>
+  <testcase name="testSubtractiveNumerals(String, int)[2]" classname="RomanConverterTest" time="0.003"/>
+  <testcase name="testSubtractiveNumerals(String, int)[3]" classname="RomanConverterTest" time="0.002"/>
+  <testcase name="testSubtractiveNumerals(String, int)[4]" classname="RomanConverterTest" time="0.001"/>
+  <testcase name="testSubtractiveNumerals(String, int)[5]" classname="RomanConverterTest" time="0.001"/>
+  <testcase name="testSubtractiveNumerals(String, int)[6]" classname="RomanConverterTest" time="0.002"/>
   <testcase name="testSubtractiveNumerals(String, int)[7]" classname="RomanConverterTest" time="0.001"/>
-  <testcase name="testSubtractiveNumerals(String, int)[8]" classname="RomanConverterTest" time="0.001"/>
+  <testcase name="testSubtractiveNumerals(String, int)[8]" classname="RomanConverterTest" time="0.002"/>
   <testcase name="testRepeatedFiveFiftyFiveHundred(String)[1]" classname="RomanConverterTest" time="0.006"/>
   <testcase name="testRepeatedFiveFiftyFiveHundred(String)[2]" classname="RomanConverterTest" time="0.001"/>
   <testcase name="testRepeatedFiveFiftyFiveHundred(String)[3]" classname="RomanConverterTest" time="0.001"/>
-  <testcase name="testInvalidCharacters(String)[1]" classname="RomanConverterTest" time="0.002"/>
+  <testcase name="testInvalidCharacters(String)[1]" classname="RomanConverterTest" time="0.001"/>
   <testcase name="testInvalidCharacters(String)[2]" classname="RomanConverterTest" time="0.001"/>
-  <testcase name="testInvalidCharacters(String)[3]" classname="RomanConverterTest" time="0.0"/>
-  <testcase name="testValuesAboveMaxLimit(String)[1]" classname="RomanConverterTest" time="0.0"/>
-  <testcase name="testValuesAboveMaxLimit(String)[2]" classname="RomanConverterTest" time="0.001"/>
-  <testcase name="testInputIsEmptyThrowsError" classname="RomanConverterTest" time="0.001"/>
-  <testcase name="testLargerValuesPrecedingSmallerKeepValue(String, int)[1]" classname="RomanConverterTest" time="0.001"/>
-  <testcase name="testLargerValuesPrecedingSmallerKeepValue(String, int)[2]" classname="RomanConverterTest" time="0.0"/>
+  <testcase name="testInvalidCharacters(String)[3]" classname="RomanConverterTest" time="0.001"/>
+  <testcase name="testValuesAboveMaxLimit(String)[1]" classname="RomanConverterTest" time="0.041"/>
+  <testcase name="testValuesAboveMaxLimit(String)[2]" classname="RomanConverterTest" time="0.002"/>
+  <testcase name="testInputIsEmptyThrowsError" classname="RomanConverterTest" time="0.002"/>
+  <testcase name="testLargerValuesPrecedingSmallerKeepValue(String, int)[1]" classname="RomanConverterTest" time="0.004"/>
+  <testcase name="testLargerValuesPrecedingSmallerKeepValue(String, int)[2]" classname="RomanConverterTest" time="0.001"/>
   <testcase name="testLargerValuesPrecedingSmallerKeepValue(String, int)[3]" classname="RomanConverterTest" time="0.001"/>
-  <testcase name="testMaxValue(String, int)[1]" classname="RomanConverterTest" time="0.001"/>
-  <testcase name="testInputIsEmptySpaceThrowsError" classname="RomanConverterTest" time="0.001"/>
-  <testcase name="testInputIsNullThrowsError" classname="RomanConverterTest" time="0.001"/>
-  <testcase name="testBaseNumerals(String, int)[1]" classname="RomanConverterTest" time="0.002"/>
-  <testcase name="testBaseNumerals(String, int)[2]" classname="RomanConverterTest" time="0.0"/>
+  <testcase name="testMaxValue(String, int)[1]" classname="RomanConverterTest" time="0.002"/>
+  <testcase name="testInputIsEmptySpaceThrowsError" classname="RomanConverterTest" time="0.0"/>
+  <testcase name="testInputIsNullThrowsError" classname="RomanConverterTest" time="0.0"/>
+  <testcase name="testBaseNumerals(String, int)[1]" classname="RomanConverterTest" time="0.0"/>
+  <testcase name="testBaseNumerals(String, int)[2]" classname="RomanConverterTest" time="0.001"/>
   <testcase name="testBaseNumerals(String, int)[3]" classname="RomanConverterTest" time="0.001"/>
-  <testcase name="testBaseNumerals(String, int)[4]" classname="RomanConverterTest" time="0.001"/>
-  <testcase name="testBaseNumerals(String, int)[5]" classname="RomanConverterTest" time="0.0"/>
+  <testcase name="testBaseNumerals(String, int)[4]" classname="RomanConverterTest" time="0.002"/>
+  <testcase name="testBaseNumerals(String, int)[5]" classname="RomanConverterTest" time="0.001"/>
   <testcase name="testBaseNumerals(String, int)[6]" classname="RomanConverterTest" time="0.001"/>
-  <testcase name="testBaseNumerals(String, int)[7]" classname="RomanConverterTest" time="0.001"/>
-  <testcase name="testInvalidSubtractiveNumerals(String)[1]" classname="RomanConverterTest" time="0.005"/>
-  <testcase name="testInvalidSubtractiveNumerals(String)[2]" classname="RomanConverterTest" time="0.0"/>
-  <testcase name="testInvalidSubtractiveNumerals(String)[3]" classname="RomanConverterTest" time="0.001"/>
+  <testcase name="testBaseNumerals(String, int)[7]" classname="RomanConverterTest" time="0.0"/>
+  <testcase name="testInvalidSubtractiveNumerals(String)[1]" classname="RomanConverterTest" time="0.003"/>
+  <testcase name="testInvalidSubtractiveNumerals(String)[2]" classname="RomanConverterTest" time="0.001"/>
+  <testcase name="testInvalidSubtractiveNumerals(String)[3]" classname="RomanConverterTest" time="0.002"/>
   <testcase name="testInvalidSubtractiveNumerals(String)[4]" classname="RomanConverterTest" time="0.0"/>
-  <testcase name="testInvalidSubtractiveNumerals(String)[5]" classname="RomanConverterTest" time="0.0"/>
+  <testcase name="testInvalidSubtractiveNumerals(String)[5]" classname="RomanConverterTest" time="0.001"/>
   <testcase name="testInvalidSubtractiveNumerals(String)[6]" classname="RomanConverterTest" time="0.002"/>
   <testcase name="testInvalidSubtractiveNumerals(String)[7]" classname="RomanConverterTest" time="0.001"/>
   <testcase name="testInvalidSubtractiveNumerals(String)[8]" classname="RomanConverterTest" time="0.001"/>
-  <testcase name="testInvalidSubtractiveNumerals(String)[9]" classname="RomanConverterTest" time="0.003"/>
-  <testcase name="testAboveThreeRepeatedNumerals(String)[1]" classname="RomanConverterTest" time="0.002"/>
+  <testcase name="testInvalidSubtractiveNumerals(String)[9]" classname="RomanConverterTest" time="0.001"/>
+  <testcase name="testAboveThreeRepeatedNumerals(String)[1]" classname="RomanConverterTest" time="0.001"/>
   <testcase name="testAboveThreeRepeatedNumerals(String)[2]" classname="RomanConverterTest" time="0.0"/>
   <testcase name="testAboveThreeRepeatedNumerals(String)[3]" classname="RomanConverterTest" time="0.001"/>
-  <testcase name="testAboveThreeRepeatedNumerals(String)[4]" classname="RomanConverterTest" time="0.0"/>
+  <testcase name="testAboveThreeRepeatedNumerals(String)[4]" classname="RomanConverterTest" time="0.001"/>
   <testcase name="testAboveThreeRepeatedNumerals(String)[5]" classname="RomanConverterTest" time="0.001"/>
   <testcase name="testAboveThreeRepeatedNumerals(String)[6]" classname="RomanConverterTest" time="0.001"/>
   <testcase name="testDoubleSubtractiveNumerals(String)[1]" classname="RomanConverterTest" time="0.002"/>
   <testcase name="testDoubleSubtractiveNumerals(String)[2]" classname="RomanConverterTest" time="0.001"/>
-  <testcase name="testDoubleSubtractiveNumerals(String)[3]" classname="RomanConverterTest" time="0.002"/>
-  <testcase name="testDoubleSubtractiveNumerals(String)[4]" classname="RomanConverterTest" time="0.001"/>
+  <testcase name="testDoubleSubtractiveNumerals(String)[3]" classname="RomanConverterTest" time="0.003"/>
+  <testcase name="testDoubleSubtractiveNumerals(String)[4]" classname="RomanConverterTest" time="0.003"/>
 </testsuite>
